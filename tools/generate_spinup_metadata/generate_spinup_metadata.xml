@@ -1,4 +1,4 @@
-<tool id="generate_spinup_metadata" name="Generate Spin-up Climate Metadata" version="@TOOL_VERSION@+galaxy@VERSION_SUFFIX@" profile="@PROFILE@">
+<tool id="generate_spinup_metadata" name="Generate Spatio-Temporal Climate Metadata" version="@TOOL_VERSION@+galaxy@VERSION_SUFFIX@" profile="@PROFILE@">
 
   <description>Compute spin-up period dates for SOC model initialization from site metadata</description>
     <macros>
